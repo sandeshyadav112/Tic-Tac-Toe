@@ -30,7 +30,18 @@ h1 {
 }h2 {
    color: red;
 }
-
+a{
+color: aqua;
+border-radius: 10px;
+margin: 1px;
+padding: 5px;
+}
+a:hover{
+color: red;
+border: 2px solid black;
+border-radius: 10px;
+margin: 1px;
+padding: 5px;}
 </style>
 </head>
 <body>
@@ -47,23 +58,38 @@ String a8=request.getParameter("a8");
 String a9=request.getParameter("a9");
 
 if(a1.equals(a2) && a2.equals(a3)){
-	status="  Wins the Match     ";
+	status="  Wins the Match:--     ";
 	status+=a1;
 }
 else if(a4.equals(a5) && a5.equals(a6)){
-	status="  Wins the Match";
+	status="  Wins the Match:--     ";
 	status+=a4;
 }
-else if(a8.equals(a7) && a8.equals(a6)){
-	status="  Wins the Match";
+else if(a8.equals(a7) && a8.equals(a9)){
+	status="  Wins the Match:--     ";
 	status+=a8;
 }
 else if(a1.equals(a5) && a5.equals(a9)){
-	status="  Wins the Match";
+	status="  Wins the Match:--     ";
 	status+=a1;
 }
+
+else if(a1.equals(a4) && a4.equals(a7)){
+	status="  Wins the Match:--     ";
+	status+=a4;
+}
+else if(a2.equals(a5) && a8.equals(a2)){
+	status="  Wins the Match:--     ";
+	status+=a8;
+}
+else if(a6.equals(a3) && a3.equals(a9)){
+	status="  Wins the Match:--     ";
+	status+=a3;
+}
+
+
 else if(a7.equals(a5) && a5.equals(a3)){
-	status="  Wins the Match";
+	status="  Wins the Match:--     ";
 	status+=a7;
 }
 else{
