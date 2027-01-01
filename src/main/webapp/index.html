@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Tic Tac Toe</title>
+<style >
+
+<style>
+body {
+content: center;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    margin: 0;
+    padding: 40px;
+}
+
+fieldset {
+    width: 22%;
+    margin-left: 35%;
+    background-color: white;
+    border: 3px solid #3498db;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+}
+
+legend {
+    font-size: 22px;
+    font-weight: bold;
+    color: white;
+    background-color: #3498db;
+    padding: 8px 25px;
+    border-radius: 8px;
+}
+
+h1 {
+    color: #243b55;
+    font-size: 32px;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+input[type="text"] {
+    width: 80px;
+    height: 80px;
+    margin: 10px;
+    border: 2px solid #3498db;
+    border-radius: 10px;
+    background-color: #f1f7ff;
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    color: #243b55;
+    outline: none;
+    transition: 0.3s;
+    box-sizing: border-box;
+}
+
+input[type="text"]:focus {
+    border-color: #e67e22;
+    background-color: #fff3e0;
+    box-shadow: 0 0 10px rgba(230,126,34,0.4);
+}
+
+input[type="text"]:hover {
+    background-color: #e3f2fd;
+    transform: scale(1.05);
+}
+
+input[type="submit"] {
+    margin-top: 15px;
+    padding: 12px 35px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+input[type="submit"]:hover {
+    background-color: #21618c;
+    transform: scale(1.05);
+}
+</style>
+
+</style>
+</head>
+<body>
+<fieldset>
+<legend>TIC TAC</legend>
+<form method="get" action="ticTac.jsp">
+<h1>Tic Tac Game</h1>
+<input type="text" name="a1" >
+<input type="text" name="a2" >
+<input type="text" name="a3" ><br><br>
+<input type="text" name="a4" >
+<input type="text" name="a5">
+<input type="text" name="a6"><br><br>
+<input type="text" name="a7">
+<input type="text" name="a8">
+<input type="text" name="a9"><br><br><br>
+<input type="submit" value="submit" class="button">
+
+</form>
+</fieldset>
+</body>
+</html>
